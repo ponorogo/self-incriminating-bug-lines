@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
-out/
-.entry.txt.tmp
+/output/
+entry.txt
